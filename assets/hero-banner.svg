@@ -1,0 +1,369 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Anshika Tiwari — Aspiring Full-Stack Developer | B.Tech CSE | Royal Sapphire 3D Hero Banner">
+  <defs>
+    <!-- Base Midnight to Royal Navy background -->
+    <linearGradient id="bgMidnight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080D1C" />
+      <stop offset="48%" stop-color="#0C1733" />
+      <stop offset="82%" stop-color="#14264A" />
+      <stop offset="100%" stop-color="#080D1C" />
+    </linearGradient>
+
+    <!-- Soft sapphire blue atmospheric illumination -->
+    <radialGradient id="sapphireGlow" cx="73%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#315B91" stop-opacity="0.48" />
+      <stop offset="45%" stop-color="#14264A" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#080D1C" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle warm champagne backlight accent -->
+    <radialGradient id="goldAura" cx="70%" cy="42%" r="28%">
+      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0.12" />
+      <stop offset="65%" stop-color="#C5A46D" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#080D1C" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle grid fade mask -->
+    <radialGradient id="gridFade" cx="65%" cy="50%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="75%" stop-color="#FFFFFF" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08" />
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="340" fill="url(#gridFade)" />
+    </mask>
+
+    <!-- Minimal architectural grid -->
+    <pattern id="archGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#315B91" stroke-width="0.6" stroke-opacity="0.16" />
+    </pattern>
+
+    <!-- Metallic Champagne Gold gradients -->
+    <linearGradient id="goldMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B6E3F" />
+      <stop offset="28%" stop-color="#C5A46D" />
+      <stop offset="52%" stop-color="#F3EBDD" />
+      <stop offset="76%" stop-color="#C5A46D" />
+      <stop offset="100%" stop-color="#7A5F35" />
+    </linearGradient>
+
+    <linearGradient id="goldRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C5A46D" />
+      <stop offset="45%" stop-color="#F3EBDD" />
+      <stop offset="85%" stop-color="#C5A46D" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#C5A46D" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Translucent Glass Panel gradients -->
+    <linearGradient id="glassBack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#315B91" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#14264A" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#080D1C" stop-opacity="0.32" />
+    </linearGradient>
+
+    <linearGradient id="glassRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3EBDD" stop-opacity="0.38" />
+      <stop offset="50%" stop-color="#315B91" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#C5A46D" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="ideGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14264A" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#0C1732" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#080D1C" stop-opacity="0.95" />
+    </linearGradient>
+
+    <linearGradient id="pillGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14264A" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#0E1B38" stop-opacity="0.58" />
+    </linearGradient>
+
+    <!-- 3D Sapphire Glass Sculpture Facet Gradients -->
+    <linearGradient id="facetTopLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6B9AD6" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#315B91" stop-opacity="0.72" />
+    </linearGradient>
+
+    <linearGradient id="facetTopRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3E6FA8" stop-opacity="0.74" />
+      <stop offset="100%" stop-color="#14264A" stop-opacity="0.82" />
+    </linearGradient>
+
+    <linearGradient id="facetMidLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A7EC0" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#1B3566" stop-opacity="0.78" />
+    </linearGradient>
+
+    <linearGradient id="facetMidRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22457A" stop-opacity="0.76" />
+      <stop offset="100%" stop-color="#0C1732" stop-opacity="0.88" />
+    </linearGradient>
+
+    <linearGradient id="facetBotLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B3664" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#080D1C" stop-opacity="0.92" />
+    </linearGradient>
+
+    <linearGradient id="facetBotRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#102040" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#060A16" stop-opacity="0.95" />
+    </linearGradient>
+
+    <linearGradient id="coreSheen" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#F3EBDD" stop-opacity="0.34" />
+      <stop offset="45%" stop-color="#5B8FD1" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#14264A" stop-opacity="0.08" />
+    </linearGradient>
+
+    <!-- Soft Shadow & Glow Filters -->
+    <filter id="dropShadow" x="-20%" y="-20%" width="145%" height="145%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#040712" flood-opacity="0.65" />
+    </filter>
+
+    <filter id="textShadow" x="-10%" y="-15%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#040712" flood-opacity="0.65" />
+    </filter>
+
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+
+    <filter id="particleGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1200" height="340" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Background Canvas & Atmospheric Illumination -->
+    <rect width="1200" height="340" fill="url(#bgMidnight)" />
+    <rect width="1200" height="340" fill="url(#archGrid)" mask="url(#gridMask)" />
+    <rect width="1200" height="340" fill="url(#sapphireGlow)" />
+    <rect width="1200" height="340" fill="url(#goldAura)" />
+
+    <!-- Subtle Inner Architectural Frame -->
+    <rect x="14" y="14" width="1172" height="312" rx="10" ry="10" fill="none" stroke="#315B91" stroke-width="0.75" stroke-opacity="0.28" />
+
+    <!-- Minimal Champagne Gold Corner Framing Brackets -->
+    <g stroke="#C5A46D" stroke-width="1.3" stroke-opacity="0.7" fill="none">
+      <path d="M 24 42 L 24 24 L 42 24" />
+      <path d="M 1158 24 L 1176 24 L 1176 42" />
+      <path d="M 24 298 L 24 316 L 42 316" />
+      <path d="M 1158 316 L 1176 316 L 1176 298" />
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- RIGHT SECTION: ROYAL 3D SAPPHIRE & GLASSMORPHISM SCENE    -->
+    <!-- ========================================================= -->
+
+    <!-- Delicate Wide Orbital Ring (background) -->
+    <g transform="translate(875, 166) rotate(-14)">
+      <ellipse cx="0" cy="0" rx="238" ry="86" fill="none" stroke="#315B91" stroke-width="0.9" stroke-opacity="0.45" stroke-dasharray="3 6" />
+      <ellipse cx="0" cy="0" rx="196" ry="64" fill="none" stroke="#F3EBDD" stroke-width="0.6" stroke-opacity="0.14" />
+    </g>
+
+    <!-- Translucent Architectural Glass Panel (Back Layer) -->
+    <g transform="translate(640, 48)">
+      <rect x="0" y="0" width="214" height="154" rx="12" fill="url(#glassBack)" stroke="url(#glassRim)" stroke-width="1" />
+      <!-- Subtle glass telemetry lines placed cleanly below the status chip -->
+      <line x1="18" y1="112" x2="78" y2="112" stroke="#C5A46D" stroke-width="1.4" stroke-opacity="0.55" />
+      <line x1="18" y1="124" x2="128" y2="124" stroke="#F3EBDD" stroke-width="1" stroke-opacity="0.18" />
+      <line x1="18" y1="136" x2="98" y2="136" stroke="#315B91" stroke-width="1" stroke-opacity="0.45" />
+      <circle cx="194" cy="22" r="2.8" fill="#C5A46D" fill-opacity="0.65" />
+    </g>
+
+    <!-- Back Half of Metallic Champagne Gold Geometric Rings (occluded behind crystal) -->
+    <g transform="translate(835, 152) rotate(-22)" fill="none">
+      <path d="M -146 0 A 146 46 0 0 1 146 0" stroke="url(#goldMetal)" stroke-width="2.2" stroke-opacity="0.72" />
+    </g>
+    <g transform="translate(835, 152) rotate(18)" fill="none">
+      <path d="M -118 0 A 118 38 0 0 1 118 0" stroke="url(#goldMetal)" stroke-width="1.5" stroke-opacity="0.58" />
+    </g>
+
+    <!-- Cast Shadow Under Floating Sapphire Sculpture -->
+    <ellipse cx="835" cy="294" rx="76" ry="11" fill="#030610" fill-opacity="0.72" filter="url(#softBlur)" />
+
+    <!-- Large Floating 3D Sapphire Glass Sculpture -->
+    <g filter="url(#dropShadow)">
+      <!-- Outer Crystal Facets -->
+      <!-- Apex: (835, 42), Upper Shoulder L: (758, 128), Upper Shoulder R: (912, 128),
+           Center Spine Top: (835, 108), Center Spine Mid: (835, 178),
+           Lower Waist L: (774, 188), Lower Waist R: (896, 188), Bottom Tip: (835, 266) -->
+      <polygon points="835,42 758,128 835,108" fill="url(#facetTopLeft)" />
+      <polygon points="835,42 835,108 912,128" fill="url(#facetTopRight)" />
+
+      <polygon points="758,128 835,108 835,178 774,188" fill="url(#facetMidLeft)" />
+      <polygon points="835,108 912,128 896,188 835,178" fill="url(#facetMidRight)" />
+
+      <polygon points="774,188 835,178 835,266" fill="url(#facetBotLeft)" />
+      <polygon points="835,178 896,188 835,266" fill="url(#facetBotRight)" />
+
+      <!-- Inner Refractive Prism Core -->
+      <polygon points="835,76 792,138 835,162 878,138" fill="url(#coreSheen)" stroke="#F3EBDD" stroke-width="0.6" stroke-opacity="0.28" />
+      <polygon points="792,138 835,162 835,228" fill="#14264A" fill-opacity="0.35" />
+
+      <!-- Crisp Specular Crystal Edge Highlights -->
+      <g fill="none" stroke-linejoin="round">
+        <polyline points="758,128 835,42 912,128" stroke="#F3EBDD" stroke-width="1.2" stroke-opacity="0.52" />
+        <line x1="835" y1="42" x2="835" y2="266" stroke="#F3EBDD" stroke-width="0.9" stroke-opacity="0.36" />
+        <polyline points="758,128 835,108 912,128" stroke="#F3EBDD" stroke-width="0.8" stroke-opacity="0.32" />
+        <polyline points="774,188 835,178 896,188" stroke="#8FB4E6" stroke-width="0.8" stroke-opacity="0.35" />
+        <polyline points="758,128 774,188 835,266 896,188 912,128" stroke="#315B91" stroke-width="1" stroke-opacity="0.7" />
+      </g>
+
+      <!-- Subtle Champagne Gold Glint at Crystal Apex -->
+      <circle cx="835" cy="42" r="2.5" fill="#F3EBDD" filter="url(#particleGlow)" />
+    </g>
+
+    <!-- Front Half of Metallic Champagne Gold Geometric Rings (wrapping IN FRONT of crystal) -->
+    <g transform="translate(835, 152) rotate(-22)" fill="none">
+      <path d="M 146 0 A 146 46 0 0 1 -146 0" stroke="url(#goldMetal)" stroke-width="2.6" />
+      <path d="M 146 0 A 146 46 0 0 1 -146 0" stroke="#F3EBDD" stroke-width="0.7" stroke-opacity="0.55" />
+      <!-- Orbital gold node -->
+      <circle cx="-112" cy="29" r="3.4" fill="#C5A46D" stroke="#F3EBDD" stroke-width="0.8" />
+    </g>
+    <g transform="translate(835, 152) rotate(18)" fill="none">
+      <path d="M 118 0 A 118 38 0 0 1 -118 0" stroke="url(#goldMetal)" stroke-width="1.8" stroke-opacity="0.85" />
+      <circle cx="94" cy="23" r="2.6" fill="#F3EBDD" />
+    </g>
+
+    <!-- Small Floating Glass Status Chip (Top Left of Sculpture) -->
+    <g transform="translate(652, 64)" filter="url(#dropShadow)">
+      <rect x="0" y="0" width="136" height="28" rx="8" fill="#14264A" fill-opacity="0.78" stroke="url(#glassRim)" stroke-width="0.9" />
+      <circle cx="14" cy="14" r="3" fill="#C5A46D" />
+      <text x="26" y="18"
+            font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace"
+            font-size="10.5"
+            font-weight="600"
+            letter-spacing="1.2"
+            fill="#F3EBDD">SYS // 3D.GLASS</text>
+    </g>
+
+    <!-- Floating Developer IDE Code Window (Foreground Right) -->
+    <g transform="translate(876, 134)" filter="url(#dropShadow)">
+      <rect x="0" y="0" width="278" height="162" rx="12" fill="url(#ideGlass)" stroke="url(#glassRim)" stroke-width="1.1" />
+
+      <!-- Top Specular Highlight Line -->
+      <line x1="16" y1="1" x2="262" y2="1" stroke="#F3EBDD" stroke-width="0.9" stroke-opacity="0.45" />
+
+      <!-- Window Header -->
+      <path d="M 0 12 A 12 12 0 0 1 12 0 L 266 0 A 12 12 0 0 1 278 12 L 278 28 L 0 28 Z" fill="#0A1328" fill-opacity="0.75" />
+      <line x1="0" y1="28" x2="278" y2="28" stroke="#315B91" stroke-width="0.8" stroke-opacity="0.45" />
+
+      <!-- Refined Window Dots -->
+      <circle cx="18" cy="14" r="3.5" fill="#C5A46D" />
+      <circle cx="31" cy="14" r="3.5" fill="#315B91" />
+      <circle cx="44" cy="14" r="3.5" fill="#F3EBDD" fill-opacity="0.7" />
+
+      <text x="262" y="18"
+            text-anchor="end"
+            font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace"
+            font-size="10"
+            letter-spacing="0.6"
+            fill="#C5A46D">profile.ts</text>
+
+      <!-- Readable Developer Code Lines -->
+      <g font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="10.8">
+        <text x="16" y="51" fill="#5D7FA8">01</text>
+        <text x="38" y="51" fill="#C5A46D">const <tspan fill="#F3EBDD">dev</tspan> <tspan fill="#7DA2D1">=</tspan> <tspan fill="#C5A46D">{</tspan></text>
+
+        <text x="16" y="72" fill="#5D7FA8">02</text>
+        <text x="50" y="72" fill="#9EB9DB">role: <tspan fill="#F3EBDD">"Full-Stack Dev"</tspan><tspan fill="#7DA2D1">,</tspan></text>
+
+        <text x="16" y="93" fill="#5D7FA8">03</text>
+        <text x="50" y="93" fill="#9EB9DB">edu: <tspan fill="#F3EBDD">"B.Tech CSE"</tspan><tspan fill="#7DA2D1">,</tspan></text>
+
+        <text x="16" y="114" fill="#5D7FA8">04</text>
+        <text x="50" y="114" fill="#9EB9DB">stack: <tspan fill="#C5A46D">[</tspan><tspan fill="#F3EBDD">"MERN", "Java", "Python"</tspan><tspan fill="#C5A46D">]</tspan><tspan fill="#7DA2D1">,</tspan></text>
+
+        <text x="16" y="135" fill="#5D7FA8">05</text>
+        <text x="50" y="135" fill="#9EB9DB">focus: <tspan fill="#F3EBDD">"AI &amp; Modern Tech"</tspan></text>
+
+        <text x="16" y="153" fill="#5D7FA8">06</text>
+        <text x="38" y="153" fill="#C5A46D">};</text>
+      </g>
+    </g>
+
+    <!-- Delicate Glowing Particles & Precision Sparkles -->
+    <g>
+      <circle cx="668" cy="222" r="1.6" fill="#C5A46D" filter="url(#particleGlow)" />
+      <circle cx="718" cy="256" r="1.2" fill="#F3EBDD" fill-opacity="0.75" />
+      <circle cx="748" cy="48" r="1.4" fill="#F3EBDD" fill-opacity="0.8" />
+      <circle cx="944" cy="64" r="1.8" fill="#C5A46D" filter="url(#particleGlow)" />
+      <circle cx="988" cy="96" r="1.1" fill="#F3EBDD" fill-opacity="0.65" />
+      <circle cx="1062" cy="78" r="1.5" fill="#C5A46D" fill-opacity="0.85" />
+      <circle cx="1116" cy="112" r="1.2" fill="#F3EBDD" fill-opacity="0.55" />
+      <circle cx="792" cy="282" r="1.3" fill="#315B91" />
+      <circle cx="626" cy="138" r="1.1" fill="#C5A46D" fill-opacity="0.7" />
+
+      <!-- 4-Point Architectural Star Sparkles -->
+      <path d="M 962 46 L 963.6 51.4 L 969 53 L 963.6 54.6 L 962 60 L 960.4 54.6 L 955 53 L 960.4 51.4 Z" fill="#F3EBDD" fill-opacity="0.85" />
+      <path d="M 702 174 L 703.2 178.2 L 707.4 179.4 L 703.2 180.6 L 702 184.8 L 700.8 180.6 L 696.6 179.4 L 700.8 178.2 Z" fill="#C5A46D" fill-opacity="0.9" />
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- LEFT SECTION: EDITORIAL TYPOGRAPHY & PERSONAL BRAND       -->
+    <!-- ========================================================= -->
+    <g transform="translate(64, 66)">
+      <!-- Eyebrow Label -->
+      <polygon points="5,3 10,8 5,13 0,8" fill="#C5A46D" />
+      <text x="20" y="12"
+            font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace"
+            font-size="12"
+            font-weight="600"
+            letter-spacing="3.4"
+            fill="#C5A46D">HELLO, WORLD — I'M</text>
+
+      <!-- Primary Visual Focal Point: Name -->
+      <text x="0" y="64"
+            filter="url(#textShadow)"
+            font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+            font-size="52"
+            font-weight="800"
+            letter-spacing="2.2"
+            fill="#F3EBDD">ANSHIKA TIWARI</text>
+
+      <!-- Metallic Champagne Gold Hairline Accent -->
+      <rect x="2" y="81" width="164" height="2.5" rx="1.25" fill="url(#goldRule)" />
+
+      <!-- Refined Subtitle -->
+      <text x="0" y="116"
+            font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+            font-size="21"
+            font-weight="600"
+            letter-spacing="0.4"
+            fill="#F3EBDD"
+            fill-opacity="0.92">Aspiring Full-Stack Developer</text>
+
+      <!-- Supporting Academic & Tech Focus Line -->
+      <text x="0" y="146"
+            font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+            font-size="14.5"
+            font-weight="400"
+            letter-spacing="0.35"
+            fill="#B7C8E0">B.Tech CSE  |  Exploring AI &amp; Modern Technologies</text>
+
+      <!-- Elegant Frosted Glass Tagline Pill -->
+      <g transform="translate(0, 174)">
+        <rect x="0" y="0" width="272" height="34" rx="17" fill="url(#pillGlass)" stroke="#C5A46D" stroke-width="0.9" stroke-opacity="0.58" />
+        <line x1="18" y1="0.8" x2="254" y2="0.8" stroke="#F3EBDD" stroke-width="0.6" stroke-opacity="0.28" />
+        <text x="136" y="21"
+              text-anchor="middle"
+              font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace"
+              font-size="11.5"
+              font-weight="600"
+              letter-spacing="2.3"
+              fill="#F3EBDD">BUILD <tspan fill="#C5A46D">•</tspan> LEARN <tspan fill="#C5A46D">•</tspan> IMPROVE</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Architectural Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="16" ry="16" fill="none" stroke="#315B91" stroke-width="1.3" stroke-opacity="0.6" />
+</svg>
