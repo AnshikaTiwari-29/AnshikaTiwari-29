@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 98" width="1200" height="98" role="img" aria-label="Featured Projects">
   <defs>
     <linearGradient id="fpBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#080D1C" />
-      <stop offset="50%" stop-color="#14264A" />
-      <stop offset="100%" stop-color="#080D1C" />
+      <stop offset="0%" stop-color="#0B0C10" />
+      <stop offset="50%" stop-color="#15161C" />
+      <stop offset="100%" stop-color="#0B0C10" />
     </linearGradient>
     <linearGradient id="fpGoldLeft" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#315B91" stop-opacity="0" />
-      <stop offset="65%" stop-color="#315B91" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#C5A46D" stop-opacity="0.95" />
+      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0" />
+      <stop offset="65%" stop-color="#C5A46D" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#F3EBDD" stop-opacity="0.9" />
     </linearGradient>
     <linearGradient id="fpGoldRight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0.95" />
-      <stop offset="35%" stop-color="#315B91" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#315B91" stop-opacity="0" />
+      <stop offset="0%" stop-color="#F3EBDD" stop-opacity="0.9" />
+      <stop offset="35%" stop-color="#C5A46D" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#C5A46D" stop-opacity="0" />
     </linearGradient>
     <filter id="fpGlow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="2" result="blur" />
@@ -29,28 +29,28 @@
 
   <g clip-path="url(#fpClip)">
     <rect width="1200" height="98" fill="url(#fpBg)" />
-    <rect x="10" y="10" width="1180" height="78" rx="8" fill="none" stroke="#315B91" stroke-width="0.7" stroke-opacity="0.3" />
+    <rect x="10" y="10" width="1180" height="78" rx="8" fill="none" stroke="#C5A46D" stroke-width="0.65" stroke-opacity="0.22" />
 
-    <!-- Left & Right Animated 3D Diamonds -->
+    <!-- Left & Right Animated 3D Champagne Gold Diamonds -->
     <g transform="translate(86, 49)">
       <g>
         <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2.5; 0,0" dur="4s" repeatCount="indefinite" />
-        <ellipse cx="0" cy="1" rx="20" ry="7" transform="rotate(-16)" fill="none" stroke="#C5A46D" stroke-width="1" stroke-opacity="0.75" />
-        <polygon points="0,-12 -9,0 0,-3" fill="#5A8ED1" />
-        <polygon points="0,-12 0,-3 9,0" fill="#22457A" />
-        <polygon points="-9,0 0,-3 0,12" fill="#14264A" />
-        <polygon points="0,-3 9,0 0,12" fill="#080D1C" />
+        <ellipse cx="0" cy="1" rx="20" ry="7" transform="rotate(-16)" fill="none" stroke="#C5A46D" stroke-width="1" stroke-opacity="0.7" />
+        <polygon points="0,-12 -9,0 0,-3" fill="#E4C892" />
+        <polygon points="0,-12 0,-3 9,0" fill="#A88652" />
+        <polygon points="-9,0 0,-3 0,12" fill="#5A482B" />
+        <polygon points="0,-3 9,0 0,12" fill="#231D14" />
       </g>
     </g>
 
     <g transform="translate(1114, 49)">
       <g>
         <animateTransform attributeName="transform" type="translate" values="0,0; 0,2.5; 0,0" dur="4s" repeatCount="indefinite" />
-        <ellipse cx="0" cy="1" rx="20" ry="7" transform="rotate(16)" fill="none" stroke="#C5A46D" stroke-width="1" stroke-opacity="0.75" />
-        <polygon points="0,-12 -9,0 0,-3" fill="#5A8ED1" />
-        <polygon points="0,-12 0,-3 9,0" fill="#22457A" />
-        <polygon points="-9,0 0,-3 0,12" fill="#14264A" />
-        <polygon points="0,-3 9,0 0,12" fill="#080D1C" />
+        <ellipse cx="0" cy="1" rx="20" ry="7" transform="rotate(16)" fill="none" stroke="#C5A46D" stroke-width="1" stroke-opacity="0.7" />
+        <polygon points="0,-12 -9,0 0,-3" fill="#E4C892" />
+        <polygon points="0,-12 0,-3 9,0" fill="#A88652" />
+        <polygon points="-9,0 0,-3 0,12" fill="#5A482B" />
+        <polygon points="0,-3 9,0 0,12" fill="#231D14" />
       </g>
     </g>
 
@@ -79,5 +79,5 @@
           fill="#F3EBDD">Featured Projects</text>
   </g>
 
-  <rect x="0.75" y="0.75" width="1198.5" height="96.5" rx="14" ry="14" fill="none" stroke="#315B91" stroke-width="1.2" stroke-opacity="0.55" />
+  <rect x="0.75" y="0.75" width="1198.5" height="96.5" rx="14" ry="14" fill="none" stroke="#34363F" stroke-width="1.2" />
 </svg>
