@@ -94,19 +94,23 @@ developer:
 
 ---
 
-## GitHub Statistics
+<div align="center">
+  <img src="./assets/github-stats-title.svg" alt="GitHub Statistics" width="100%" />
+</div>
+
+<br />
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=AnshikaTiwari-29&show_icons=true&hide_border=false&bg_color=131016&border_color=3B2230&title_color=E3A6B1&icon_color=B8A2D4&text_color=E6DCE0&ring_color=9E2A4B&border_radius=10"
+    src="https://github-readme-stats.vercel.app/api?username=AnshikaTiwari-29&show_icons=true&hide_border=false&bg_color=0E1016&border_color=30323C&title_color=C5A46D&icon_color=C5A46D&text_color=F3EBDD&ring_color=C5A46D&border_radius=12"
     alt="Anshika Tiwari's GitHub Statistics"
-    height="175"
+    height="182"
   />
-  &nbsp;
+  &nbsp;&nbsp;
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnshikaTiwari-29&layout=compact&hide_border=false&bg_color=131016&border_color=3B2230&title_color=E3A6B1&text_color=E6DCE0&border_radius=10"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnshikaTiwari-29&layout=compact&hide_border=false&bg_color=0E1016&border_color=30323C&title_color=C5A46D&text_color=F3EBDD&border_radius=12"
     alt="Most Used Programming Languages on GitHub"
-    height="175"
+    height="182"
   />
 </div>
 
@@ -114,7 +118,7 @@ developer:
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com?user=AnshikaTiwari-29&background=131016&border=3B2230&stroke=3B2230&ring=9E2A4B&fire=D48996&currStreakNum=F5EFF2&sideNums=F5EFF2&currStreakLabel=E3A6B1&sideLabels=B8A2D4&dates=8E8089&border_radius=10"
+    src="https://streak-stats.demolab.com?user=AnshikaTiwari-29&background=0E1016&border=30323C&stroke=2B2D36&ring=C5A46D&fire=F3EBDD&currStreakNum=F3EBDD&sideNums=F3EBDD&currStreakLabel=C5A46D&sideLabels=C5A46D&dates=9E988E&border_radius=12"
     alt="GitHub Contribution Streak"
   />
 </div>
