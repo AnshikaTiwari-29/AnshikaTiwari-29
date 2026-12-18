@@ -53,7 +53,7 @@ developer:
 ---
 
 <div align="center">
-  <img src="./assets/featured-projects-header.svg" alt="Featured Projects" width="100%" />
+  <img src="./assets/featured-projects-banner.svg" alt="Featured Projects" width="100%" />
 </div>
 
 <br />
@@ -61,7 +61,7 @@ developer:
 <div align="center">
   <a href="https://campushire-omega.vercel.app/">
     <img
-      src="./assets/project-campushire.svg"
+      src="./assets/campushire-card.svg"
       alt="CampusHire — Full-stack MERN placement portal uniting students, recruiters, and university placement cells with role-level eligibility & RBAC. Stack: React, Vite, Node.js, Express.js, MongoDB, JWT"
       width="100%"
     />
@@ -69,7 +69,7 @@ developer:
 </div>
 
 <div align="center">
-  <a href="https://github.com/AnshikaTiwari-29/campushire"><img src="./assets/btn-github.svg" alt="CampusHire GitHub Repository" height="30" /></a>
+  <a href="https://github.com/AnshikaTiwari-29/campushire"><img src="./assets/github-btn.svg" alt="CampusHire GitHub Repository" height="30" /></a>
   &nbsp;&nbsp;
   <a href="https://campushire-omega.vercel.app/"><img src="./assets/btn-live.svg" alt="CampusHire Live Demo" height="30" /></a>
 </div>
@@ -79,7 +79,7 @@ developer:
 <div align="center">
   <a href="https://rogexai.streamlit.app/">
     <img
-      src="./assets/project-rogex.svg"
+      src="./assets/rogex-card.svg"
       alt="RogeX AI — Python & Streamlit academic study workspace featuring document chat, smart notes, PDF utilities, quizzes, and flashcards. Stack: Python, Streamlit, Custom CSS, Pillow"
       width="100%"
     />
@@ -87,7 +87,7 @@ developer:
 </div>
 
 <div align="center">
-  <a href="https://github.com/AnshikaTiwari-29/RogeX"><img src="./assets/btn-github.svg" alt="RogeX AI GitHub Repository" height="30" /></a>
+  <a href="https://github.com/AnshikaTiwari-29/RogeX"><img src="./assets/github-btn.svg" alt="RogeX AI GitHub Repository" height="30" /></a>
   &nbsp;&nbsp;
   <a href="https://rogexai.streamlit.app/"><img src="./assets/btn-live.svg" alt="RogeX AI Live Demo" height="30" /></a>
 </div>
