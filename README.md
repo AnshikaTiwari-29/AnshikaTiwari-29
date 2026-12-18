@@ -53,7 +53,7 @@ developer:
 ---
 
 <div align="center">
-  <img src="./assets/featured-projects-banner.svg" alt="Featured Projects" width="100%" />
+  <img src="./assets/featured-projects-title.svg" alt="Featured Projects" width="100%" />
 </div>
 
 <br />
