@@ -44,7 +44,7 @@ developer:
 
 <div align="center">
   <img
-    src="./assets/tech-stack.svg"
+    src="./assets/tech-stack-board.svg"
     alt="Technical Skills Overview: Languages (Java, Python, JavaScript), Frontend (React, HTML5, CSS3, Streamlit), Backend (Node.js, Express.js, REST API, JWT Auth), Database & ODM (MongoDB, MySQL, Mongoose ODM), Deployment & Cloud (Vercel, Render, Streamlit Cloud), Tools (Git, GitHub, VS Code, Vite, Jest, npm)"
     width="100%"
   />
