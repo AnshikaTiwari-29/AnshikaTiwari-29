@@ -1,4 +1,4 @@
-<div align="center">
+~<div align="center">
   <a href="https://anshika-portfolio-bice.vercel.app/">
     <img src="./assets/hero-banner.svg" alt="Anshika Tiwari — Aspiring Full-Stack Developer, B.Tech CSE, Build Learn Improve" width="100%" />
   </a>
