@@ -182,8 +182,8 @@ developer:
 
 <div align="center">
   <img
-    src="./assets/closing-quote.svg"
-    alt="If there is 1% chance, sometimes that chance is good enough to achieve."
+    src="./assets/quote-banner.svg"
+    alt="Turning curiosity into code, and ideas into impact."
     width="100%"
   />
 </div>
