@@ -177,3 +177,28 @@ developer:
 <div align="center">
   <img src="./assets/footer-royal.svg" alt="Anshika Tiwari — Build, Learn, Improve" width="100%" />
 </div>
+
+<br />
+
+<div align="center">
+  <img
+    src="./assets/closing-quote.svg"
+    alt="If there is 1% chance, sometimes that chance is good enough to achieve."
+    width="100%"
+  />
+</div>
+
+<br />
+
+<div align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=AnshikaTiwari-29&color=C5A46D&labelColor=121318&style=flat-square&label=PROFILE%20VIEWS"
+    alt="Profile Views"
+  />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="./assets/thanks-note.svg" alt="Thanks for visiting my profile ♥" height="42" />
+</div>
