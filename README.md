@@ -52,76 +52,45 @@ developer:
 
 ---
 
-## Featured Projects
+<div align="center">
+  <img src="./assets/featured-projects-header.svg" alt="Featured Projects" width="100%" />
+</div>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 · CampusHire</h3>
-      <p>
-        A full-stack MERN university placement and career portal uniting students across academic streams, recruiting organizations, and the Placement Cell with role-level eligibility, an interview prep hub, and RBAC portals.
-      </p>
-      <p>
-        <code>React</code> · <code>Vite</code> · <code>Node.js</code> · <code>Express.js</code> · <code>MongoDB</code> · <code>JWT</code>
-      </p>
-      <p>
-        <a href="https://github.com/AnshikaTiwari-29/campushire"><strong>Repository</strong></a>
-        &nbsp;·&nbsp;
-        <a href="https://campushire-omega.vercel.app/"><strong>Live Demo</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 · RogeX AI</h3>
-      <p>
-        An academic assistant frontend prototype built with Python and Streamlit, featuring a multi-page study workspace for document chat, PDF utilities, smart notes, quiz generation, flashcards, and document comparison.
-      </p>
-      <p>
-        <code>Python</code> · <code>Streamlit</code> · <code>Custom CSS</code> · <code>Pillow</code>
-      </p>
-      <p>
-        <a href="https://github.com/AnshikaTiwari-29/RogeX"><strong>Repository</strong></a>
-        &nbsp;·&nbsp;
-        <a href="https://rogexai.streamlit.app/"><strong>Live Demo</strong></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 · Anshika Portfolio</h3>
-      <p>
-        Personal developer portfolio built with React and Vite, featuring a VS Code-inspired interactive workspace, cursor-reactive HTML5 canvas grid, 3D tilt project cards, and dark/light design tokens.
-      </p>
-      <p>
-        <code>React</code> · <code>Vite</code> · <code>JavaScript (ES6+)</code> · <code>CSS3</code> · <code>Canvas</code>
-      </p>
-      <p>
-        <a href="https://github.com/AnshikaTiwari-29/Anshika-Portfolio"><strong>Repository</strong></a>
-        &nbsp;·&nbsp;
-        <a href="https://anshika-portfolio-bice.vercel.app/"><strong>Live Demo</strong></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 · Java Beginner Journey</h3>
-      <p>
-        A learning repository documenting core Java programming fundamentals, problem-solving practice, and Git &amp; GitHub open-source workflow habits—growing one commit at a time.
-      </p>
-      <p>
-        <code>Java</code> · <code>Problem Solving</code> · <code>Git</code> · <code>GitHub</code>
-      </p>
-      <p>
-        <a href="https://github.com/AnshikaTiwari-29/Java-Beginner-Journey"><strong>Repository</strong></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<br />
 
-<details>
-  <summary>More repositories on GitHub</summary>
-  <br />
+<div align="center">
+  <a href="https://campushire-omega.vercel.app/">
+    <img
+      src="./assets/project-campushire.svg"
+      alt="CampusHire — Full-stack MERN placement portal uniting students, recruiters, and university placement cells with role-level eligibility & RBAC. Stack: React, Vite, Node.js, Express.js, MongoDB, JWT"
+      width="100%"
+    />
+  </a>
+</div>
 
-  - **[VeriScope (MERN)](https://github.com/AnshikaTiwari-29/veriscope-mern)** — Full-stack MERN news credibility & misinformation checker with heuristic scoring, JWT authentication, RBAC, MongoDB aggregation stats, and Jest unit tests (`React`, `Node.js`, `Express.js`, `MongoDB`, `Jest`).
+<div align="center">
+  <a href="https://github.com/AnshikaTiwari-29/campushire"><img src="./assets/btn-github.svg" alt="CampusHire GitHub Repository" height="30" /></a>
+  &nbsp;&nbsp;
+  <a href="https://campushire-omega.vercel.app/"><img src="./assets/btn-live.svg" alt="CampusHire Live Demo" height="30" /></a>
+</div>
 
-</details>
+<br />
+
+<div align="center">
+  <a href="https://rogexai.streamlit.app/">
+    <img
+      src="./assets/project-rogex.svg"
+      alt="RogeX AI — Python & Streamlit academic study workspace featuring document chat, smart notes, PDF utilities, quizzes, and flashcards. Stack: Python, Streamlit, Custom CSS, Pillow"
+      width="100%"
+    />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/AnshikaTiwari-29/RogeX"><img src="./assets/btn-github.svg" alt="RogeX AI GitHub Repository" height="30" /></a>
+  &nbsp;&nbsp;
+  <a href="https://rogexai.streamlit.app/"><img src="./assets/btn-live.svg" alt="RogeX AI Live Demo" height="30" /></a>
+</div>
 
 ---
 
