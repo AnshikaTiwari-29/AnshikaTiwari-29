@@ -188,27 +188,19 @@ Technologies I actively use and demonstrate across my public repositories:
 
 ---
 
-## Let's Connect
+## Connect With Me
 
-<div align="center">
-  <a href="https://github.com/AnshikaTiwari-29">
-    <img src="https://img.shields.io/badge/GitHub-AnshikaTiwari--29-1B151E?style=for-the-badge&logo=github&logoColor=E3A6B1&labelColor=5E172E" alt="GitHub Profile" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/anshika-tiwari-b32567322">
-    <img src="https://img.shields.io/badge/LinkedIn-Anshika%20Tiwari-1B151E?style=for-the-badge&labelColor=3B1C32" alt="LinkedIn Profile" />
-  </a>
-  &nbsp;
-  <a href="https://anshika-portfolio-bice.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-1B151E?style=for-the-badge&logo=vercel&logoColor=E3A6B1&labelColor=5E172E" alt="Personal Portfolio" />
-  </a>
-  &nbsp;
-  <a href="mailto:anshikatiwari29uk@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Reach%20Out-1B151E?style=for-the-badge&logo=gmail&logoColor=B8A2D4&labelColor=3B1C32" alt="Email Anshika Tiwari" />
-  </a>
-</div>
+<p>
+  <a href="mailto:anshikatiwari29@gmail.com"><img src="./assets/icons/email.svg" alt="Email icon" width="22" height="22" align="absmiddle" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:anshikatiwari29@gmail.com">anshikatiwari29@gmail.com</a>
+</p>
 
-<br />
+<p>
+  <a href="https://www.instagram.com/itz_anshika.29"><img src="./assets/icons/instagram.svg" alt="Instagram icon" width="22" height="22" align="absmiddle" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/itz_anshika.29">@itz_anshika.29</a>
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/anshika-tiwari-b32567322"><img src="./assets/icons/linkedin.svg" alt="LinkedIn icon" width="22" height="22" align="absmiddle" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/anshika-tiwari-b32567322">in/anshika-tiwari-b32567322</a>
+</p>
 
 ---
 
