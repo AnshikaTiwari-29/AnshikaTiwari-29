@@ -171,5 +171,5 @@ developer:
 ---
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Anshika Tiwari — Build, Learn, Improve" width="100%" />
+  <img src="./assets/footer-royal.svg" alt="Anshika Tiwari — Build, Learn, Improve" width="100%" />
 </div>

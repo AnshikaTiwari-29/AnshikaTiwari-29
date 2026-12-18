@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="Anshika Tiwari — Build, Learn, Improve Footer">
+  <defs>
+    <!-- Deep Obsidian Charcoal with subtle Midnight Sapphire depth -->
+    <linearGradient id="ftrBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080B12" />
+      <stop offset="28%" stop-color="#0D111C" />
+      <stop offset="50%" stop-color="#121622" />
+      <stop offset="72%" stop-color="#0D111C" />
+      <stop offset="100%" stop-color="#080B12" />
+    </linearGradient>
+
+    <radialGradient id="ftrGoldGlow" cx="50%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0.12" />
+      <stop offset="55%" stop-color="#315B91" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#080B12" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="ftrWaveFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0F1A" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#14264A" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0B0F1A" stop-opacity="0.3" />
+    </linearGradient>
+
+    <linearGradient id="ftrWaveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#315B91" stop-opacity="0.12" />
+      <stop offset="25%" stop-color="#C5A46D" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#F3EBDD" stop-opacity="0.88" />
+      <stop offset="75%" stop-color="#C5A46D" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#315B91" stop-opacity="0.12" />
+    </linearGradient>
+
+    <linearGradient id="ftrRuleL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0" />
+      <stop offset="100%" stop-color="#C5A46D" stop-opacity="0.75" />
+    </linearGradient>
+
+    <linearGradient id="ftrRuleR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C5A46D" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#C5A46D" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="ftrGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#C5A46D" stroke-width="0.5" stroke-opacity="0.06" />
+    </pattern>
+
+    <filter id="ftrSpark" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="ftrClip">
+      <rect width="1200" height="140" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ftrClip)">
+    <!-- Canvas & Atmospheric Lighting -->
+    <rect width="1200" height="140" fill="url(#ftrBg)" />
+    <rect width="1200" height="140" fill="url(#ftrGrid)" />
+    <rect width="1200" height="140" fill="url(#ftrGoldGlow)" />
+
+    <!-- Subtle Inner Frame & Champagne Gold Corner Ticks -->
+    <rect x="12" y="12" width="1176" height="116" rx="9" fill="none" stroke="#C5A46D" stroke-width="0.6" stroke-opacity="0.2" />
+    <g stroke="#C5A46D" stroke-width="1.2" stroke-opacity="0.7" fill="none">
+      <path d="M 22 36 L 22 20 L 38 20" />
+      <path d="M 1162 20 L 1178 20 L 1178 36" />
+      <path d="M 22 104 L 22 120 L 38 120" />
+      <path d="M 1162 120 L 1178 120 L 1178 104" />
+    </g>
+
+    <!-- Elegant Champagne Gold & Sapphire Ribbon Wave -->
+    <path d="M 0 32 C 260 58, 490 10, 740 34 C 940 54, 1085 18, 1200 30 L 1200 0 L 0 0 Z"
+          fill="url(#ftrWaveFill)" />
+    <path d="M 0 32 C 260 58, 490 10, 740 34 C 940 54, 1085 18, 1200 30"
+          fill="none" stroke="url(#ftrWaveStroke)" stroke-width="1.4" />
+
+    <!-- Flanking Animated 3D Champagne Gold Diamonds -->
+    <g transform="translate(110, 76)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-2.5; 0,0" dur="4.2s" repeatCount="indefinite" />
+        <ellipse cx="0" cy="1" rx="22" ry="7.5" transform="rotate(-16)" fill="none" stroke="#C5A46D" stroke-width="1" stroke-opacity="0.68" />
+        <polygon points="0,-11 -8,0 0,-2.5" fill="#E4C892" />
+        <polygon points="0,-11 0,-2.5 8,0" fill="#A88652" />
+        <polygon points="-8,0 0,-2.5 0,11" fill="#5A482B" />
+        <polygon points="0,-2.5 8,0 0,11" fill="#231D14" />
+      </g>
+    </g>
+
+    <g transform="translate(1090, 76)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,2.5; 0,0" dur="4.2s" repeatCount="indefinite" />
+        <ellipse cx="0" cy="1" rx="22" ry="7.5" transform="rotate(16)" fill="none" stroke="#C5A46D" stroke-width="1" stroke-opacity="0.68" />
+        <polygon points="0,-11 -8,0 0,-2.5" fill="#E4C892" />
+        <polygon points="0,-11 0,-2.5 8,0" fill="#A88652" />
+        <polygon points="-8,0 0,-2.5 0,11" fill="#5A482B" />
+        <polygon points="0,-2.5 8,0 0,11" fill="#231D14" />
+      </g>
+    </g>
+
+    <!-- Stylish Centered Editorial Signature Typography -->
+    <text x="600" y="64"
+          text-anchor="middle"
+          font-family="'Georgia', 'Playfair Display', 'Times New Roman', serif"
+          font-style="italic"
+          font-size="27"
+          font-weight="700"
+          letter-spacing="1.6"
+          fill="#F3EBDD">Anshika Tiwari</text>
+
+    <!-- Symmetric Champagne Gold Rules + Tagline -->
+    <line x1="312" y1="88" x2="452" y2="88" stroke="url(#ftrRuleL)" stroke-width="1" />
+    <line x1="748" y1="88" x2="888" y2="88" stroke="url(#ftrRuleR)" stroke-width="1" />
+    <polygon points="456,88 459,85 462,88 459,91" fill="#C5A46D" filter="url(#ftrSpark)" />
+    <polygon points="738,88 741,85 744,88 741,91" fill="#C5A46D" filter="url(#ftrSpark)" />
+
+    <text x="600" y="92"
+          text-anchor="middle"
+          font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace"
+          font-size="11.5"
+          font-weight="600"
+          letter-spacing="2.8"
+          fill="#C5A46D">BUILD <tspan fill="#F3EBDD">•</tspan> LEARN <tspan fill="#F3EBDD">•</tspan> IMPROVE</text>
+
+    <text x="600" y="116"
+          text-anchor="middle"
+          font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, sans-serif"
+          font-size="11.5"
+          letter-spacing="0.8"
+          fill="#9E988E">Crafted with intention  ·  github.com/AnshikaTiwari-29</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="138.5" rx="14" ry="14" fill="none" stroke="#30323C" stroke-width="1.2" />
+</svg>
