@@ -42,16 +42,13 @@ developer:
 
 ## Technical Skills
 
-Technologies I actively use and demonstrate across my public repositories:
-
-| Category | Stack |
-| :--- | :--- |
-| **Programming Languages** | ![Java](https://img.shields.io/badge/Java-1B151E?style=flat-square&logo=openjdk&logoColor=E3A6B1) ![Python](https://img.shields.io/badge/Python-1B151E?style=flat-square&logo=python&logoColor=E3A6B1) ![JavaScript](https://img.shields.io/badge/JavaScript-1B151E?style=flat-square&logo=javascript&logoColor=E3A6B1) |
-| **Frontend Development** | ![React](https://img.shields.io/badge/React-1B151E?style=flat-square&logo=react&logoColor=B8A2D4) ![HTML5](https://img.shields.io/badge/HTML5-1B151E?style=flat-square&logo=html5&logoColor=B8A2D4) ![CSS3](https://img.shields.io/badge/CSS3-1B151E?style=flat-square&logo=css&logoColor=B8A2D4) ![Streamlit](https://img.shields.io/badge/Streamlit-1B151E?style=flat-square&logo=streamlit&logoColor=B8A2D4) |
-| **Backend Development** | ![Node.js](https://img.shields.io/badge/Node.js-1B151E?style=flat-square&logo=nodedotjs&logoColor=D48996) ![Express.js](https://img.shields.io/badge/Express.js-1B151E?style=flat-square&logo=express&logoColor=D48996) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1B151E?style=flat-square&logo=fastapi&logoColor=D48996) ![JWT](https://img.shields.io/badge/JWT%20Auth-1B151E?style=flat-square&logo=jsonwebtokens&logoColor=D48996) |
-| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-1B151E?style=flat-square&logo=mongodb&logoColor=B8A2D4) ![Mongoose](https://img.shields.io/badge/Mongoose-1B151E?style=flat-square&logo=mongoose&logoColor=B8A2D4) ![MySQL](https://img.shields.io/badge/MySQL-1B151E?style=flat-square&logo=mysql&logoColor=B8A2D4) |
-| **Developer Tools** | ![Git](https://img.shields.io/badge/Git-1B151E?style=flat-square&logo=git&logoColor=E3A6B1) ![GitHub](https://img.shields.io/badge/GitHub-1B151E?style=flat-square&logo=github&logoColor=E3A6B1) ![VS Code](https://img.shields.io/badge/VS%20Code-1B151E?style=flat-square&logo=vscodium&logoColor=E3A6B1) ![Vite](https://img.shields.io/badge/Vite-1B151E?style=flat-square&logo=vite&logoColor=E3A6B1) ![Jest](https://img.shields.io/badge/Jest-1B151E?style=flat-square&logo=jest&logoColor=E3A6B1) |
-| **Cloud & Other Technologies** | ![Vercel](https://img.shields.io/badge/Vercel-1B151E?style=flat-square&logo=vercel&logoColor=D48996) ![Render](https://img.shields.io/badge/Render-1B151E?style=flat-square&logo=render&logoColor=D48996) ![Streamlit Cloud](https://img.shields.io/badge/Streamlit%20Cloud-1B151E?style=flat-square&logo=streamlit&logoColor=D48996) |
+<div align="center">
+  <img
+    src="./assets/tech-stack.svg"
+    alt="Technical Skills Overview: Languages (Java, Python, JavaScript), Frontend (React, HTML5, CSS3, Streamlit), Backend (Node.js, Express.js, REST API, JWT Auth), Database & ODM (MongoDB, MySQL, Mongoose ODM), Deployment & Cloud (Vercel, Render, Streamlit Cloud), Tools (Git, GitHub, VS Code, Vite, Jest, npm)"
+    width="100%"
+  />
+</div>
 
 ---
 
